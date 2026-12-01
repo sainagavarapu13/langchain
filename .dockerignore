@@ -1,7 +1,6 @@
 # Git
 .git
 .github
-
 # Python
 __pycache__
 *.pyc
@@ -12,14 +11,12 @@ __pycache__
 .ruff_cache
 *.egg-info
 .tox
-
 # IDE
 .idea
 .vscode
 
 # Worktree
 worktree
-
 # Test artifacts
 .coverage
 htmlcov
