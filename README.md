@@ -1,5 +1,5 @@
 <div align="center">
-  <a href="https://docs.langchain.com/oss/python/langchain/overview">
+  <a href="https://docs.langchain.com/oss/python/langchain/overview"> 
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset=".github/images/logo-dark.svg">
       <source media="(prefers-color-scheme: light)" srcset=".github/images/logo-light.svg">
